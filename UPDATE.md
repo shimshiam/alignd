@@ -23,7 +23,8 @@ What it does, in order:
 ## After it runs
 - Add a dated entry to [CHANGELOG.md](CHANGELOG.md) in plain words: what changed for the person using the app.
 - Update the fun-facts numbers in the README (the script prints test count, tables and schema version).
-- Publish: push `main` (Pages redeploys the demo automatically), then attach `release/Alignd-Demo.zip` to a new release `vX.Y.Z`. The README's download link always points at the latest release.
+- Publish: push `main`, then publish `demo/` as the root of the `gh-pages` branch (`scripts/refresh-showcase.sh --push` does both). GitHub Pages serves that branch at https://shimshiam.github.io/alignd/. Attach `release/Alignd-Demo.zip` to a new release `vX.Y.Z`. The README's download link always points at the latest release.
+- This GitHub repo is SHA-256 (that is how GitHub created it). A SHA-1 clone cannot push to it; `--push` rebuilds a SHA-256 copy when needed.
 
 ## Rules
 - Only invented sample data. Never use real accounts, the database, emails, host names or env files.
