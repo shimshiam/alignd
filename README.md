@@ -2,6 +2,8 @@
 
 <img src="assets/hero.webp" alt="Align’d on desktop (week calendar) and phone (Accountability, dark theme)" width="100%">
 
+<img src="assets/logo.svg" alt="Align’d icon" width="72" height="72">
+
 # Align’d
 
 ### Plan together. Show up. Prove it.
@@ -141,7 +143,7 @@ Deep dives on every feature, including the exact scoring and counting rules, are
 | | |
 |---|---|
 | 🌐 **[Live demo](https://shimshiam.github.io/alignd/)** | Opens in any modern browser on desktop or phone. |
-| 📦 **[Offline demo (.zip, ~0.3 MB)](https://github.com/shimshiam/alignd/releases/latest/download/Alignd-Demo.zip)** | Unzip, then double-click `index.html`. Needs no internet. |
+| 📦 **[Offline demo (.zip, ~0.4 MB)](https://github.com/shimshiam/alignd/releases/latest/download/Alignd-Demo.zip)** | Unzip, then double-click `index.html`. Needs no internet. |
 
 **More things to try:** mark *Log 3 Agency hours* done on **Accountability** · accept Sam's request on **Today** · ask the coach *"when am I free tomorrow"* · drag a card on a project board · log hours on **Work** · switch the theme with the moon button · change what Sam sees in **Sharing & access**. The **Reset** button on the demo bar puts everything back.
 

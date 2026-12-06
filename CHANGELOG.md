@@ -2,6 +2,10 @@
 
 This is what changed in Align’d, newest first, written for people rather than for git. The showcase and the demo get refreshed from the app with one command (see [UPDATE.md](UPDATE.md)).
 
+## Showcase 1.0.2 · 2026-12-05
+- New **Align’d A** app icon: two overlapping calendar bars (purple and teal) with a white shared-time lens, on the today-blue tile. Favicon, Apple touch icon, and a logo in this README.
+- The live app also gets a softer, slower hover on desktop section cards (280ms lift, 340ms shadow).
+
 ## Showcase 1.0.1 · 2026-12-05
 - The sample 12-week tracker now has a realistic mix of **Moved**, **Kept + moved** and **Missed + moved** tiles, spread across the weeks. This week's said-vs-did and the 6-day streak are unchanged.
 - Screenshots and the demo rebuilt from the latest app polish (card patterns, stat tiles, empty states).
