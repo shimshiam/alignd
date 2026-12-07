@@ -1,5 +1,10 @@
 <div align="center">
 
+<a href="https://shimshiam.github.io/alignd/media/explainer.html"><img src="assets/media/explainer-poster.webp" alt="▶ Play the Align’d 1-minute explainer video (widescreen, with sound)" width="100%"></a>
+
+<sub>▶ <b><a href="https://shimshiam.github.io/alignd/media/explainer.html">Watch the 1-minute explainer</a></b> (widescreen, with sound) · <a href="https://github.com/shimshiam/alignd/blob/main/demo/media/alignd-explainer.mp4">MP4 on GitHub</a><br>Music: “Bright Side Street” by WSOS Team (<a href="https://wsos.app/music/bright-side-street">CC0</a>)</sub>
+
+
 <img src="assets/hero.webp" alt="Align’d on desktop (week calendar) and phone (Accountability, dark theme)" width="100%">
 
 <img src="assets/logo.svg" alt="Align’d icon" width="72" height="72">
@@ -110,6 +115,12 @@ The main screens each have their own phone layout, built for thumbs rather than 
 | <img src="assets/screens/profile-desktop-midnight.webp" alt="Profile, dark"> | <img src="assets/screens/calendar-month-desktop-midnight.webp" alt="Month view, dark"> |
 
 </details>
+
+---
+
+## Website walkthrough (coming soon)
+
+A longer, thorough walkthrough of the Align’d website itself, going screen by screen through how it works, is on the way. It will be added here.
 
 ---
 
