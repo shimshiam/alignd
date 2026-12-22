@@ -4,8 +4,11 @@
 
 <sub>▶ <b><a href="https://shimshiam.github.io/alignd/media/explainer.html">Watch the 1-minute explainer</a></b> (widescreen, with sound) · <a href="https://github.com/shimshiam/alignd/blob/main/demo/media/alignd-explainer.mp4">MP4 on GitHub</a><br>Music: “Bright Side Street” by WSOS Team (<a href="https://wsos.app/music/bright-side-street">CC0</a>)</sub>
 
+<br><br>
 
-<img src="assets/hero.webp" alt="Align’d on desktop (week calendar) and phone (Accountability, dark theme)" width="100%">
+<img src="assets/hero.webp" alt="Align’d desktop Today Command Center and mobile AI Coach in Midnight glass theme" width="100%">
+
+<br>
 
 <img src="assets/logo.svg" alt="Align’d icon" width="72" height="72">
 
@@ -13,215 +16,131 @@
 
 ### Plan together. Show up. Prove it.
 
-A shared calendar, work tracker and accountability coach for **two people building something together**.
-You can see when your partner is free, ask for time in three taps, track the hours that actually happened, and keep each other honest about what you said you'd do.
+A shared calendar, work &amp; goals tracker, and transparent AI accountability coach built for **co-founders and partners building together**.
+See when your partner is free, schedule into mutual open windows in seconds, track real work hours, and keep each other honest about what you said you'd do.
 
-<a href="https://shimshiam.github.io/alignd/"><img src="https://img.shields.io/badge/▶_Try_the_live_demo-2F7CF6?style=for-the-badge" alt="Try the live demo"></a>&nbsp;<a href="https://github.com/shimshiam/alignd/releases/latest/download/Alignd-Demo.zip"><img src="https://img.shields.io/badge/⬇_Download_offline_demo-6E56F0?style=for-the-badge" alt="Download the offline demo"></a>
+<a href="https://shimshiam.github.io/alignd/"><img src="https://img.shields.io/badge/▶_Try_the_Live_Demo-0A6CFF?style=for-the-badge" alt="Try the live demo"></a>&nbsp;<a href="https://github.com/shimshiam/alignd/releases/latest/download/Alignd-Demo.zip"><img src="https://img.shields.io/badge/⬇_Download_Offline_Demo_(v2.0.0)-6D4AFF?style=for-the-badge" alt="Download offline demo"></a>&nbsp;<img src="https://img.shields.io/badge/Themes-Daylight_%26_Midnight_Glass-10B981?style=for-the-badge" alt="Daylight and Midnight Glass Themes">
 
-**Try it in 60 seconds:** open the demo, tick off a promise on Accountability, accept Sam's request on Today, then ask the coach *"when am I free tomorrow?"*
+**Try it in 60 seconds:** open the live demo, toggle **Daylight / Midnight**, accept Sam's conflict-checked time request on **Today**, switch **Snap 15m ↔ 30m** with **Partner Overlay** on **Calendar**, then ask **Align’d Coach** *"When are Sam &amp; I free tomorrow?"*
 
-<sub>No sign-up, no install. The demo runs on an invented sample week, and anything you change stays in your own browser.</sub>
+<sub>Zero sign-up, zero install, zero tracking. Runs 100% locally in your browser on anonymized sample data with <code>localStorage</code> persistence.</sub>
 
 </div>
 
 ---
 
-## Who it's for
+## Why Align’d
 
-Align’d is for **co-founders, creative partners, freelancers sharing a client, study buddies**: any pair whose calendars, to-do lists and promises keep drifting apart. It's built around one main partner, with room for a few more people at their own sharing levels.
+Most productivity tools split your day into silos: calendars don't know what you promised, task boards don't know when your partner is free, and habit trackers ignore real schedules. **Align’d** unifies all three into a single Apple-glass workspace with granular per-person privacy controls.
 
-Most tools pick one of those jobs. Calendars don't know what you promised. Task boards don't know when you're free. Habit apps don't know your partner exists. Align’d keeps all three in one place, shared at exactly the level you choose.
-
-| The problem | What Align’d does |
+| The Problem | How Align’d Solves It |
 |---|---|
-| "Are you free Thursday?" turning into ten messages | **Connect:** ask for 30, 60 or 90 minutes and it suggests slots that fit *both* calendars. Once they accept, it's on both calendars. |
-| Not knowing whether your partner is heads-down or free | **Presence**, worked out from their calendar: Free, Busy, Focus or Away, plus "free at 11". |
-| Hours that disappear | **One hours rule:** finished calendar blocks plus logged time, per project, with a weekly target. |
-| Promises that quietly slide | **Said vs did:** choose today's commitments in the morning and close them out in the evening. Moving one to another day is tracked as *moved*, not missed. |
-| Oversharing | **Five sharing levels per person, per direction**, from nothing up to your full work and goals. |
+| **"Are you free Thursday?" chains** | **Partner Overlay &amp; Shared Free Windows:** see live presence (*Free, Busy, Focus, Away*) and mutual open slots side-by-side, then book in two clicks. |
+| **Sparse, disconnected daily views** | **Today Command Center:** partner status banner, full start–end schedule rows with same-day open gaps, live commitment check-offs, and tap-first Morning/Evening rituals. |
+| **Promises that quietly vanish** | **Said vs. Did Accountability:** commitments are tracked across a 12-week heatmap where rescheduled promises are logged honestly as **Moved**—never hidden or lumped into *Missed*. |
+| **Black-box AI assistants** | **Transparent AI Coach:** master ON/OFF toggle, monthly spend cap &amp; budget meter, 5 per-source *"What Coach Can See"* privacy switches, and a live per-message token/cost log. |
 
 ---
 
-## A quick tour
+## Product Tour
 
-> Every screenshot below is from the demo build, using invented people (Alex, Sam, Jordan K., Devon R., Priya N., Lena M.) and invented projects. Most images follow your GitHub theme, light or dark. People tagged SAMPLE are seeded contacts.
+> All screenshots are captured directly from the live v2.0 interactive demo using anonymized sample personas (**Alex** &amp; **Sam**, plus team contacts). Images automatically adapt to your GitHub **Light (Daylight)** or **Dark (Midnight)** theme.
 
-### Today: now, next, and who's waiting
-<img src="assets/flows/flow-accept-a-time.webp" alt="Animation: accepting Sam's time request on Today, then seeing it land on the week calendar" width="80%">
+### 1. Today — Command Center &amp; Daily Rituals
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/today-desktop-midnight.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/screens/today-desktop-daylight.webp">
+  <img src="assets/screens/today-desktop-midnight.webp" alt="Align’d Today Command Center" width="100%">
+</picture>
 
-<sub>Above: accepting Sam's request on Today, then finding it on the week calendar.</sub>
-
-A live countdown for the block you're in, what's next, every request waiting on you (each one checked against your day), your partner's current status, and the week at a glance.
-
-### Calendar: both of you, one grid
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/calendar-week-desktop-midnight.webp"><img src="assets/screens/calendar-week-desktop-daylight.webp" alt="Week calendar with partner overlay, project colours and overbooked day warning"></picture>
-
-Day, week and month views. Your partner's events (or busy blocks) are layered in their colour. Overbooked days get flagged, and pending requests show as dashed blocks.
-
-### Connect: ask, pick, done
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/connect-desktop-midnight.webp"><img src="assets/screens/connect-desktop-daylight.webp" alt="Connect screen with a time request that fits both calendars"></picture>
-
-Requests come with slots scored against **both** calendars. The scoring prefers sooner times, avoids leaving useless 20-minute gaps, and won't split your deep-work blocks. When finding a time, the browser only ever receives the resulting slots, never the other person's calendar.
-
-### Accountability and the 12-week tracker
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/accountability-desktop-midnight.webp"><img src="assets/screens/accountability-desktop-daylight.webp" alt="Accountability: said vs did, week strip, open commitments, nudge history, isometric tracker"></picture>
-
-Morning check-in, evening said-vs-did, a streak, and nudges that respect quiet hours. The tracker draws 12 weeks as an isometric grid with one tile per day. Each tile has a glyph etched into it, so *kept*, *missed* and *moved* are told apart by shape, not only by colour.
-
-<table><tr>
-<td width="36%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/tracker-desktop-midnight.webp"><img src="assets/screens/tracker-desktop-daylight.webp" alt="Isometric 12-week tracker with legend: kept, missed, moved, today"></picture></td>
-<td width="64%"><img src="assets/flows/flow-keep-a-promise.webp" alt="Animation: marking commitments done updates said-vs-did live"></td>
-</tr></table>
-
-### Work: projects, board, hours
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/work-desktop-midnight.webp"><img src="assets/screens/work-desktop-daylight.webp" alt="Work overview: logged hours, focus, target progress, projects and tasks"></picture>
-
-<details><summary>Project board, hand-offs and lead funnel</summary>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/project-board-desktop-midnight.webp"><img src="assets/screens/project-board-desktop-daylight.webp" alt="Project board with to do, doing, done, hand-off and lead funnel"></picture>
-
-</details>
-
-Projects with weekly hour targets, a task board you can drag cards across, hand-offs (passing a piece of work to your partner), and a lead funnel for sales-style work. **One rule for hours:** logged time + finished calendar blocks, never counted twice. Export the week as CSV.
-
-### Goals that update themselves
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/screens/goal-desktop-midnight.webp"><img src="assets/screens/goal-desktop-daylight.webp" alt="Goal detail: 46% progress ring, key results (auto and manual), burn-up chart"></picture>
-
-Key results can track hours, finished tasks or funnel stages automatically, or you can bump them by hand.
-
-### Ask Coach
-<img src="assets/flows/flow-ask-coach.webp" alt="Animation: typing a question to Ask Coach and getting two suggested times with a Send to Sam button" width="80%">
-
-*"When am I free tomorrow?"*, *"Find two hours with Sam this week"*, *"How many hours on Beacon?"* The built-in coach answers from your own data and can turn an answer into a button ("Send to Sam"). The optional AI coach is off by default. It can only *draft* changes, and you tap to approve each one.
-
-### On your phone
-<table><tr>
-<td><img src="assets/screens/today-phone-midnight.webp" alt="Today on phone, dark"></td>
-<td><img src="assets/screens/calendar-week-phone-daylight.webp" alt="Week calendar on phone"></td>
-<td><img src="assets/screens/connect-phone-daylight.webp" alt="Connect on phone"></td>
-<td><img src="assets/screens/accountability-phone-midnight.webp" alt="Accountability on phone, dark"></td>
-</tr></table>
-
-The main screens each have their own phone layout, built for thumbs rather than squeezed down.
+- **Partner Status &amp; Shared Windows Banner:** live partner presence (<code>Heads-down · Free at 11:30 AM</code>) with clickable mutual free windows (<code>+ 11:30 AM – 12:30 PM</code>, <code>+ 3:30 PM – 4:30 PM</code>) and tap-first **Morning Check-in** &amp; **Evening Reflection** modals.
+- **Accountability Strip:** live completion progress, 14-day kept streak, weekly countable work hours (<code>18.5h / 24h</code>), and partner momentum side-by-side.
+- **Compact Schedule &amp; Waiting on You:** crisp single-line start–end rows (covering through 11:00 PM), strictly same-day open-gap quick-schedule pills, and conflict-checked partner time requests.
 
 <details>
-<summary><b>More screens</b> (people, sharing, find a time, hours, decisions, check-in, profile, month)</summary>
-
-| | |
-|---|---|
-| <img src="assets/screens/people-desktop-daylight.webp" alt="People"> | <img src="assets/screens/sharing-desktop-daylight.webp" alt="Sharing and access levels"> |
-| <img src="assets/screens/find-a-time-desktop-daylight.webp" alt="Find a time: both calendars with suggested options"> | <img src="assets/screens/hours-desktop-daylight.webp" alt="Hours and data"> |
-| <img src="assets/screens/decisions-desktop-daylight.webp" alt="Two-key decisions: a decision passes only when everyone says yes"> | <img src="assets/screens/checkin-desktop-daylight.webp" alt="Morning and evening check-in"> |
-| <img src="assets/screens/profile-desktop-midnight.webp" alt="Profile, dark"> | <img src="assets/screens/calendar-month-desktop-midnight.webp" alt="Month view, dark"> |
-
+<summary><b>Preview Morning Check-in Modal (Daylight &amp; Midnight)</b></summary>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/checkin-desktop-midnight.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/screens/checkin-desktop-daylight.webp">
+  <img src="assets/screens/checkin-desktop-midnight.webp" alt="Morning Check-in Modal" width="90%">
+</picture>
 </details>
 
 ---
 
-## Website walkthrough (coming soon)
+### 2. Calendar — Snap 15m / 30m &amp; Partner Overlay
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/calendar-week-desktop-midnight.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/screens/calendar-week-desktop-daylight.webp">
+  <img src="assets/screens/calendar-week-desktop-midnight.webp" alt="Align’d Shared Week Calendar with Partner Overlay" width="100%">
+</picture>
 
-A longer, thorough walkthrough of the Align’d website itself, going screen by screen through how it works, is on the way. It will be added here.
-
----
-
-## How it works, in plain words
-
-1. **You and your partner pair up** with a short code and each choose how much the other sees. You decide per person and per direction.
-2. **Your calendar drives everything.** Presence, free time, hours and the "now / next" cards all come from it. You can also import Google, iCloud or Outlook calendars read-only.
-3. **Each morning** you choose a few commitments. **Each evening** you mark each one done, missed or moved. That builds your streak and the 12-week tracker.
-4. **Anything that touches the other person**, like moving a shared meeting, booking time or making a decision, becomes a request they accept. Nothing moves behind anyone's back.
-5. **When something changes**, everyone affected sees it within a second (status changes at the edge of an event can take up to about 15 seconds). The server rebuilds each person's screen *for that person*, so nobody is ever sent data they aren't allowed to see.
-
-Deep dives on every feature, including the exact scoring and counting rules, are in **[docs/BREAKDOWNS.md](docs/BREAKDOWNS.md)**.
+- **Functional &amp; Visual Snap (<code>15m</code> / <code>30m</code>):** toggle between quarter-hour and half-hour grid subdivisions; dragging on any column snaps cleanly with a live time preview pill.
+- **Partner Overlay &amp; Shared Free Slots:** overlay your partner's schedule cleanly side-by-side with zero text collision and highlight mutual free windows on demand.
+- **Full-Day Coverage:** 7:00 AM – 11:00 PM grid with zero clipping on late evening sessions, plus Week &amp; Month views.
 
 ---
 
-## Fun facts
+### 3. Work, Goals &amp; 12-Week Accountability Tracker
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/work-desktop-midnight.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/screens/work-desktop-daylight.webp">
+  <img src="assets/screens/work-desktop-midnight.webp" alt="Align’d Work, Quarterly Goals, and 12-Week Accountability Tracker" width="100%">
+</picture>
 
-- **"Moved" is its own state.** Pushing a promise to tomorrow doesn't count as a failure, but it also can't repair a streak that was already broken.
-- **Your partner's calendar never reaches your browser** when you find a time together. The server compares both calendars and sends back only the suggested slots.
-- **5 sharing levels × 4 privacy switches** (quiet hours, focus shows as busy, hide titles, expiry) for every person you're connected to, set separately in each direction.
-- **The demo is the real interface.** Its data was recorded by clicking through the real app on an invented week: **317 actions** were replayed against a throwaway copy of the server and saved, so the buttons you press in the demo give the answers the app would give.
-- **One runtime dependency.** The server is Node 24 with its built-in SQLite, plus `ws` for realtime. There's no frontend framework and the real app has no build step.
-- **366 automated tests** in 89 suites (364 pass and 2 are skipped on purpose; 0 fail).
-- **47 database tables** at **schema version 6**.
-- **43 addressable routes** (a few are design previews). The main screens each have a desktop and a phone layout, in a light (Daylight) and a dark (Midnight) theme.
-
----
-
-## Try it
-
-| | |
-|---|---|
-| 🌐 **[Live demo](https://shimshiam.github.io/alignd/)** | Opens in any modern browser on desktop or phone. |
-| 📦 **[Offline demo (.zip, ~0.4 MB)](https://github.com/shimshiam/alignd/releases/latest/download/Alignd-Demo.zip)** | Unzip, then double-click `index.html`. Needs no internet. |
-
-**More things to try:** mark *Log 3 Agency hours* done on **Accountability** · accept Sam's request on **Today** · ask the coach *"when am I free tomorrow"* · drag a card on a project board · log hours on **Work** · switch the theme with the moon button · change what Sam sees in **Sharing & access**. The **Reset** button on the demo bar puts everything back.
-
-<sub>A few buttons (sign-in, email, Google, calendar sync) only show the flow in the demo; see the FAQ below.</sub>
+- **One Hours Rule:** weekly progress per project combines completed countable calendar blocks and logged focus sessions.
+- **Quarterly Goals &amp; Key Results:** interactive <code>+</code> / <code>−</code> steppers, live completion bars, goal creation modal, and confirmation-guarded deletion.
+- **12-Week “Said vs. Did” Heatmap:** visualizes *All Kept*, *Mostly Kept*, *Moved (Rescheduled)*, and *Missed* days alongside Alex vs. Sam streak metrics.
 
 ---
 
-## Roadmap
+### 4. Ask Coach — Transparent AI Accountability Coach
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/coach-desktop-midnight.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/screens/coach-desktop-daylight.webp">
+  <img src="assets/screens/coach-desktop-midnight.webp" alt="Align’d AI Accountability Coach two-column workspace" width="100%">
+</picture>
 
-**Now:** small private beta.
-
-**Next**
-- [ ] Public sign-up and hosted accounts
-- [ ] A public booking page for the booking link
-- [ ] Writing back to Google, iCloud and Outlook calendars (today it's read-only)
-- [ ] Push and SMS nudges (today they're in-app only)
-- [ ] Repeating events in Align’d's own calendar
-- [ ] Choosing your timezone in the app
-- [ ] Larger teams (today: up to 12 partners, plus contacts)
-
-Want to be told when it opens up? ⭐ Star or watch this repo. Releases are announced here.
+- **Cohesive Two-Column Workspace:** conversational coach on the left with one-click prompt chips and actionable booking buttons (*"Book 11:30 AM Sync w/ Sam"* adds directly to Today &amp; Calendar).
+- **Single Unified Inspector Rail:** master AI Coach toggle, live **Monthly Budget Meter**, 5 interactive **"What Coach Can See"** privacy switches (turning off *Partner Availability* immediately restricts Coach from reading Sam's schedule), live **Token &amp; Cost Activity Log**, and switchable/archivable Coach Threads.
 
 ---
 
-## Privacy and security
+### 5. Responsive Phone Layout (Daylight &amp; Midnight)
+<div align="center">
+  <img src="assets/screens/today-phone-midnight.webp" alt="Today on Phone (Midnight)" width="23%">&nbsp;
+  <img src="assets/screens/calendar-week-phone-midnight.webp" alt="Calendar on Phone (Midnight)" width="23%">&nbsp;
+  <img src="assets/screens/coach-phone-midnight.webp" alt="AI Coach on Phone (Midnight)" width="23%">&nbsp;
+  <img src="assets/screens/today-phone-daylight.webp" alt="Today on Phone (Daylight)" width="23%">
+</div>
 
-**In the demo:** there's no server and no account. It makes no requests to any outside server, and everything you change lives in your browser's local storage until you press Reset. Every name, project and number is invented.
+---
 
-**In the app:**
-- You choose what each person sees, level by level, and every change to access is written to an access log you can read.
-- Passwords are hashed with scrypt, and sign-in and email are rate-limited. Two-step sign-in works with an authenticator app, emailed codes or recovery codes.
-- Calendar sync stays **off until you turn it on**. Imports are read-only, every fetch is listed for you, and private or loopback network addresses are refused.
-- The AI coach is **off by default** and both partners have to opt in. It reads only what your sharing levels allow, treats imported text as untrusted, never acts without your tap, and runs under a monthly spending cap.
-- The code has been through several rounds of security and privacy review, and the fixes come with tests.
+## Architecture &amp; Engineering Highlights
+
+- **Apple-Glass Design System:** custom CSS token architecture for **Daylight** and **Midnight** themes using translucent frosted surfaces, specular top hairlines, tabular numerals, and responsive desktop + mobile navigation.
+- **Privacy-Tiered Partner Sharing:** 5 sharing levels per person (*Presence Only → Free/Busy → Calendar Blocks → Full Work &amp; Goals*), enforced consistently across calendar overlays and AI Coach context boundaries.
+- **AI Transparency &amp; Cost Guardrails:** explicit per-source context switches, monthly budget ceilings, and per-message token/cost telemetry built directly into the Coach rail.
+- **Zero-Backend Interactive Demo:** self-contained vanilla JS/CSS/HTML SPA (~108 KB total) with full interactive state persisted in <code>localStorage</code> and one-click reset—works online on GitHub Pages or offline from <code>Alignd-Demo.zip</code>.
+- **Evolution:** Align’d was built as a working cross-device partner accountability system and continues to evolve as the personal &amp; partner scheduling core of our next-generation unified workspace.
 
 ---
 
 ## FAQ
 
-<details><summary><b>Is the source code open?</b></summary>
-Not right now. This repository holds the showcase, the demo and the release notes. The app's source is private while it's in beta.
+<details><summary><b>Is the backend source code public?</b></summary>
+No. This repository hosts the public portfolio showcase, interactive sample-data demo, screenshots, explainer video, and release notes. The private production backend and personal data remain private.
 </details>
 
-<details><summary><b>How can the demo work without a server?</b></summary>
-It runs the real Align’d interface in your browser. Instead of a server, a small built-in stand-in answers each request from data recorded from the real app on an invented sample week. When you click something, the demo plays back the change the real server made for that same action and saves it in your browser's local storage. Calendars are rebuilt for any week you scroll to.
+<details><summary><b>Does the live demo send any data to a server?</b></summary>
+No. The demo runs 100% locally in your browser on anonymized sample data with zero network calls, zero analytics, and zero external API requests. Click <b>Reset</b> in the top bar at any time to restore the initial sample week.
 </details>
 
-<details><summary><b>Why does the demo start on Tuesday, Dec 1 at 9:41 AM?</b></summary>
-The demo runs on a sample clock, so the sample week always looks "live". It starts at 9:41 AM when you first open it and then ticks in real time.
-</details>
-
-<details><summary><b>Does the demo send my typing anywhere?</b></summary>
-No. It has no server, no analytics and no outside requests. Anything you type stays in local storage in your browser. Reset (or clearing site data) removes it.
-</details>
-
-<details><summary><b>Can I use the demo on my phone?</b></summary>
-Yes. Open the live demo on your phone and you'll get the phone layout.
-</details>
-
-<details><summary><b>Some buttons don't do anything.</b></summary>
-Signing in, two-step setup, email, Google connect and calendar sync need a real account and server, so in the demo those buttons only show the flow. Everything else works on the sample data.
-</details>
-
-<details><summary><b>Is the AI coach in the demo?</b></summary>
-No. The demo uses the built-in coach, which answers from the sample data with fixed rules. Nothing goes to an AI service.
+<details><summary><b>How do I run the offline demo?</b></summary>
+Download <a href="https://github.com/shimshiam/alignd/releases/latest/download/Alignd-Demo.zip"><code>Alignd-Demo.zip</code></a> from the latest release, unzip it, and open <code>index.html</code> in any modern browser.
 </details>
 
 ---
 
-<div align="center"><sub>Align’d · showcase updated 2026-12-05 · see the <a href="CHANGELOG.md">changelog</a> for what's new · © 2026, all rights reserved</sub></div>
+<div align="center"><sub>Align’d · v2.0.0 Portfolio Showcase · updated 2026-12-22 · see <a href="CHANGELOG.md">CHANGELOG.md</a> · © 2026</sub></div>
